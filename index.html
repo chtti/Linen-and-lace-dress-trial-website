@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linen & Lace - Designer Trial Gallery</title>
+    
+    <!-- PWA & Netlify Friendly -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#fcfbf7">
+    
+    <!-- SEO & Social Media Meta Tags -->
+    <meta name="description" content="A sophisticated trial gallery for dress designers. Upload, preview, and analyze your collections in a high-fashion digital showroom.">
+    <meta property="og:title" content="Linen & Lace - Designer Trial Gallery">
+    <meta property="og:description" content="Experience your dress designs in a high-fashion digital showroom. Built for trial and portfolio purposes.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&q=80&w=1200&h=630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Core UI Frameworks -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Private Analytics (Visible only to owner) -->
+    <!-- Note: Replace G-TRACKING_ID with your actual ID in Netlify environment variables or here directly -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TRACKING_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-TRACKING_ID', {
+        'anonymize_ip': true,
+        'cookie_flags': 'SameSite=None;Secure'
+      });
+    </script>
+    
+    <style>
+        :root {
+            --bg-primary: #fcfbf7;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-primary);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            color: #1c1917;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Smooth transitions for all interactive elements */
+        * {
+            transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 150ms;
+        }
+
+        /* Custom scrollbar for a premium look */
+        ::-webkit-scrollbar {
+          width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+          background: var(--bg-primary);
+        }
+        ::-webkit-scrollbar-thumb {
+          background: #e7e5e4;
+          border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+          background: #d6d3d1;
+        }
+
+        /* Loading animation for images */
+        .img-loading {
+          background: linear-gradient(110deg, #f5f5f4 8%, #fbfbfb 18%, #f5f5f4 33%);
+          background-size: 200% 100%;
+          animation: 1.5s shine linear infinite;
+        }
+        @keyframes shine {
+          to {
+            background-position-x: -200%;
+          }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
